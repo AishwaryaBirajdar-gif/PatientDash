@@ -4,14 +4,14 @@ import { useNavigate } from "react-router-dom";
 const StoreNavbar = () => {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
   const [userInitials, setUserInitials] = useState("");
-  const [role, setRole] = useState("");
+  const [role, setRole] = useState(""); // Role of the logged-in user
   const navigate = useNavigate();
 
   useEffect(() => {
     // Simulate checking for user login (e.g., token or user data in localStorage)
     const token = localStorage.getItem("jwt");
     const user = localStorage.getItem("username") || localStorage.getItem("useremail");
-    const userRole = localStorage.getItem("role");
+    const userRole = localStorage.getItem("role"); // Get the user role from localStorage
 
     if (token && user) {
       setIsLoggedIn(true);
@@ -27,7 +27,7 @@ const StoreNavbar = () => {
   }, []);
 
   const handleButtonClick = () => {
-      navigate("/medical-store-profile");
+    navigate("/medical-store-profile");
   };
 
   return (
@@ -40,22 +40,46 @@ const StoreNavbar = () => {
               Home
             </a>
           </li>
-          <li>
-            <a href="/store/stock" className="hover:text-gray-300">
-              Stock
-            </a>
-          </li>
-          <li>
-            <a href="/store/PatientRequest" className="hover:text-gray-300">
-              Request
-            </a>
-          </li>
-          <li>
-            <a href="/store/Orders" className="hover:text-gray-300">
-              Orders
-            </a>
-          </li>
-      
+
+          {role === "store" && (
+            <>
+              <li>
+                <a href="/store/stock" className="hover:text-gray-300">
+                  Stock
+                </a>
+              </li>
+              <li>
+                <a href="/store/PatientRequest" className="hover:text-gray-300">
+                  Request
+                </a>
+              </li>
+              <li>
+                <a href="/store/Orders" className="hover:text-gray-300">
+                  Orders
+                </a>
+              </li>
+            </>
+          )}
+
+          {role === "patient" && (
+            <>
+              <li>
+                <a href="/appointments" className="hover:text-gray-300">
+                  Appointments
+                </a>
+              </li>
+              <li>
+                <a href="/awareness" className="hover:text-gray-300">
+                  Awareness
+                </a>
+              </li>
+              <li>
+                <a href="/first-aid" className="hover:text-gray-300">
+                  First Aid
+                </a>
+              </li>
+            </>
+          )}
 
           {!isLoggedIn ? (
             <li>

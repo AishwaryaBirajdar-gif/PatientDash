@@ -1,0 +1,248 @@
+/* General styles */
+.home-patient-container {
+    font-family: 'Roboto', sans-serif;
+    color: #2e4053;
+    background-color: #f7f9fb;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Section */
+.home-header {
+    text-align: center;
+    background: linear-gradient(to right, #3b8d99, #5fa8d3);
+    color: white;
+    padding: 50px 20px;
+    box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.home-title {
+    font-size: 4rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.home-subtitle {
+    font-size: 1.8rem;
+    margin-top: 10px;
+    font-style: italic;
+    font-weight: 500;
+}
+
+/* Image and Info Section */
+.image-info-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 50px 20px;
+    align-items: center;
+    margin-top: 40px;
+}
+
+.motivational-image-container {
+    width: 50%;
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.motivational-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: transform 0.5s ease;
+}
+
+/* Hover effect for image */
+.motivational-image-container:hover .motivational-image {
+    transform: scale(1.1);
+}
+
+.motivational-image-container:hover {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* Info Section */
+.info-section {
+    width: 45%;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.info-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2874a6;
+    margin-bottom: 20px;
+}
+
+.info-subtext {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #5dade2;
+}
+
+.info-contact {
+    font-size: 1.4rem;
+    color: #2874a6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.info-contact .fa-phone {
+    margin-right: 10px;
+}
+
+/* Inspiring Health Quotes Section */
+.quotes-section {
+    text-align: center;
+    margin: 60px 20px;
+}
+
+.quotes-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.quote-box {
+    background-color: #ffffff;
+    padding: 30px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #2e4053;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    width: 30%;
+    text-align: center;
+    animation: fadeIn 2s ease-out;
+}
+
+/* Section Titles */
+.section-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #2874a6;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 30px;
+}
+
+/* Features Section */
+.features-section {
+    text-align: center;
+    margin: 50px 20px;
+}
+
+.features-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+}
+
+.feature {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px 30px;
+    width: 30%;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 2s ease-out;
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: #2874a6;
+}
+
+.feature h3 {
+    font-size: 1.8rem;
+    margin-top: 15px;
+    color: #2874a6;
+}
+
+.feature p {
+    font-size: 1.2rem;
+    color: #5dade2;
+}
+
+/* FAQ Section */
+.faq-section {
+    margin: 60px 20px;
+}
+
+.faq-container details {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.faq-container summary {
+    font-weight: bold;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.faq-container p {
+    font-size: 1.1rem;
+    color: #5dade2;
+}
+
+/* Specialists Section */
+.specialists-section {
+    margin: 50px 20px;
+}
+
+.specialists-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.specialist {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 30%;
+}
+
+.specialist-image {
+    width: 80%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.specialist h3 {
+    margin-top: 15px;
+    font-size: 1.5rem;
+    color: #2874a6;
+}
+
+.specialist p {
+    font-size: 1.1rem;
+    color: #5dade2;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
