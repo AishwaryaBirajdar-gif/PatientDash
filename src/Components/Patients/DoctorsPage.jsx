@@ -1,11 +1,11 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom"; // Import Link from react-router-dom
-import johnImage from "../Images/doc1.jpeg";
-import janeImage from "../Images/doc2.jpeg";
-import mikeImage from "../Images/doc3.jpeg";
-import emilyImage from "../Images/doc4.jpeg";
-import sarahImage from "../Images/doc5.jpeg";
-import robertImage from "../Images/doc1.jpeg";
+import johnImage from "../../Images/doc1.jpeg";
+import janeImage from "../../Images/doc2.jpeg";
+import mikeImage from "../../Images/doc3.jpeg";
+import emilyImage from "../../Images/doc4.jpeg";
+import sarahImage from "../../Images/doc5.jpeg";
+import robertImage from "../../Images/doc1.jpeg";
 
 const doctors = [
   {

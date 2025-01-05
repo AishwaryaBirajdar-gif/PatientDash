@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
-import snakeImage from "../Images/snake.jpeg";
-import heartImage from "../Images/heart.png";
-import strokeImage from "../Images/stroke.png";
-import burnImage from "../Images/burn.png";
+import snakeImage from "../../Images/snake.jpeg"; // Correct relative path
+import heartImage from "../../Images/heart.png";
+import strokeImage from "../../Images/stroke.png";
+import burnImage from "../../Images/burn.png";
+
 
 // Example first aid instructions for various situations
 const firstAidInstructions = [
@@ -209,29 +210,30 @@ const FirstAidPage = () => {
           Click the link below to download a comprehensive first aid guide.
         </p>
         <a
-          href="/files/first-aid-manual.pdf" // Path to your PDF file
-          download
-          style={{
-            padding: '15px 30px',
-            backgroundColor: '#ffffff',
-            color: '#28a745',
-            textDecoration: 'none',
-            borderRadius: '8px',
-            fontSize: '1.3em',
-            fontWeight: 'bold',
-            transition: 'background-color 0.3s ease, color 0.3s ease',
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.backgroundColor = '#218838';
-            e.currentTarget.style.color = '#fff';
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.backgroundColor = '#ffffff';
-            e.currentTarget.style.color = '#28a745';
-          }}
-        >
-          Download Manual
-        </a>
+  href="/files/first-aid-manual.pdf"
+  download
+  style={{
+    padding: '15px 30px',
+    backgroundColor: '#ffffff',
+    color: '#28a745',
+    textDecoration: 'none',
+    borderRadius: '8px',
+    fontSize: '1.3em',
+    fontWeight: 'bold',
+    transition: 'background-color 0.3s ease, color 0.3s ease',
+  }}
+  onMouseEnter={(e) => {
+    e.currentTarget.style.backgroundColor = '#218838';
+    e.currentTarget.style.color = '#fff';
+  }}
+  onMouseLeave={(e) => {
+    e.currentTarget.style.backgroundColor = '#ffffff';
+    e.currentTarget.style.color = '#28a745';
+  }}
+>
+  Download Manual
+</a>
+
       </div>
     </div>
   );

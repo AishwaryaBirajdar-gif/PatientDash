@@ -28,7 +28,7 @@ function App() {
         {/* Patient Routes */}
         <Route path="/" element={<HomePatient />} />
         <Route path="/patient-profile" element={<PatientProfile />} />
-        <Route path="/doctors" element={<DoctordsPatient />} /> {/* Doctors page */}
+        <Route path="/doctors" element={<DoctorsPage />} />
         <Route path="/awareness" element={<AwarenessPatient />} />
         <Route path="/first-aid" element={<FirstAidPatient />} />
         <Route path="/appointments" element={<AppointmentsPatient />} />
