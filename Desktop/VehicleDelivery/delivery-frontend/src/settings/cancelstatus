@@ -1,0 +1,51 @@
+import React, { useState } from 'react';
+
+const CancelStatus = () => {
+  const [statusText, setStatusText] = useState('');
+
+  const handleUpdateStatus = async (e) => {
+    e.preventDefault();
+    console.log('Updating cancel status:', statusText);
+    
+    // Placeholder for backend integration
+    // try {
+    //   const response = await fetch('/api/update-cancel-status', {
+    //     method: 'POST',
+    //     headers: { 'Content-Type': 'application/json' },
+    //     body: JSON.stringify({ status: statusText }),
+    //   });
+    //   if (response.ok) {
+    //     alert('Cancel status updated successfully!');
+    //   } else {
+    //     alert('Failed to update cancel status.');
+    //   }
+    // } catch (error) {
+    //   console.error('Error:', error);
+    //   alert('An error occurred. Please try again.');
+    // }
+  };
+
+  return (
+    <div className="p-6 bg-gray-50 min-h-screen flex items-center justify-center">
+      <div className="bg-white p-6 rounded-lg shadow-md max-w-xl w-full">
+        <div className="mb-4">
+          <h2 className="text-xl font-semibold text-gray-800">Cancel Status</h2>
+          <p className="text-gray-500">Update cancel status, per line 1 cancel status</p>
+        </div>
+        <form onSubmit={handleUpdateStatus}>
+          <div className="space-y-4">
+            <div>
+              <label htmlFor="cancelStatus" className="block text-sm font-medium text-gray-700">Cancel Status</label>
+              <textarea name="cancelStatus" value={statusText} onChange={(e) => setStatusText(e.target.value)} rows="6" className="mt-1 block w-full rounded-md border-gray-300 shadow-sm"></textarea>
+            </div>
+            <div className="flex justify-end">
+              <button type="submit" className="py-2 px-4 rounded-md text-white bg-indigo-600 hover:bg-indigo-700">Update</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  );
+};
+
+export default CancelStatus;
